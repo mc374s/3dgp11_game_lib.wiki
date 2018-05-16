@@ -11,6 +11,6 @@ if(KEY_BOARD.Space){
 ```
 //　#define KEY_UP(vk_code) ((GetAsyncKeyState(vk_code) & 0x8000 ? 0 : 1))
 if(KEY_UP('Z')){
-    funcDoAnotherthine();
+    funcDoAnotherthing();
 }
 ```
