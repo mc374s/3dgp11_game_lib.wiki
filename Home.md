@@ -1,6 +1,6 @@
 Welcome to the 3dgp11_game_engine wiki!
 
-キー入力の例<br>
+### キー入力の例
 `スペース`キーを押している時
 ```
 if(KEY_BOARD.Space){
@@ -14,7 +14,7 @@ if(KEY_TRACKER.released.C){
 }
 ```
 
-コントローラー入力の例<br>
+### コントローラー入力の例
 `X`ボタンを押している時
 ```
 if(GAME_PAD.buttons.a){
