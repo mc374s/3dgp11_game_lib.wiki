@@ -17,7 +17,7 @@ if(KEY_TRACKER.released.C){
 ### コントローラー入力の例
 `X`ボタンを押している時
 ```
-if(GAME_PAD.buttons.a){
+if(GAME_PAD.buttons.x){
     funcDoSomething();
 }
 ```
